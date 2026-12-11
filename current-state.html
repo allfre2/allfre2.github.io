@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My current state of mind | Alfredo Luzón</title>
+
+    <!-- Google Fonts & Tailwind CSS CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="s.css" type="text/css" media="screen" charset="utf-8">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Oxygen', 'sans-serif'],
+                    },
+                    colors: {
+                        slateBg: '#f8fafc',
+                        charcoal: '#1e293b',
+                        mutedGray: '#64748b',
+                        accentBlue: '#475569',
+                        cardBg: '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-slate-700 selection:text-white dark:bg-[#0b0f19] dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Top Navigation / Language Bar & Theme Toggle -->
+    <header class="w-full max-w-4xl mx-auto px-6 pt-8 flex justify-between items-center">
+        <div class="text-xs uppercase tracking-widest font-bold text-slate-500 dark:text-slate-400">
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 mr-1.5 animate-pulse"></span>
+            <span data-i18n="navStatus">Available for Software Engineering Projects</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <div class="flex items-center bg-slate-200 dark:bg-slate-800 p-1 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-300 shadow-inner">
+                <button id="theme-toggle" onclick="toggleDarkMode()" aria-label="Toggle Dark Mode" class="px-3 py-1 rounded-md transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-amber-400 shadow-sm hover:text-slate-900 dark:hover:text-amber-300 flex items-center justify-center">
+                    <i id="theme-icon" class="fa-solid fa-moon text-sm"></i>
+                </button>
+            </div>
+
+            <div class="flex items-center bg-slate-200 dark:bg-slate-800 p-1 rounded-lg text-sm font-semibold text-slate-700 dark:text-slate-300 shadow-inner">
+                <button id="btn-en" onclick="switchLang('en')" class="px-3 py-1 rounded-md transition-all bg-white text-slate-900 shadow-sm dark:bg-slate-700 dark:text-white">EN</button>
+                <button id="btn-es" onclick="switchLang('es')" class="px-3 py-1 rounded-md transition-all text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">ES</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="w-full max-w-4xl mx-auto px-6 py-12 flex-grow space-y-16">
+        <article class="space-y-10">
+            <header class="border-b border-slate-200 dark:border-slate-800 pb-8">
+                <a href="./index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span data-i18n="backHome">Back to home</span>
+                </a>
+                <h1 data-i18n="articleTitle" class="mt-8 text-left text-4xl md:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
+                    This is what's on my mind right now
+                </h1>
+                <p data-i18n="articleIntro" class="mt-6 text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
+                    A living collection of ideas that are keeping my attention and shaping what I want to explore next.
+                </p>
+            </header>
+
+            <section class="space-y-4">
+                <h2 data-i18n="buildingTitle" class="text-2xl font-bold text-slate-800 dark:text-slate-100 hover-shift inline-block border-l-4 border-slate-700 dark:border-slate-400 pl-3">
+                    What I'm building
+                </h2>
+                <div data-i18n-html="buildingText" class="space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+                    <p>
+                        After working with service-oriented architectures, SOA, and partially decoupled systems,
+                        I started reading books about architecture, DevOps practices, and cloud services.
+                        Over the last three or four years, I have read books such as:
+                    </p>
+                    <ul class="space-y-2 list-disc pl-6">
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.manning.com/books/microservices-patterns" target="_blank" rel="noopener noreferrer">Microservices Patterns</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.oreilly.com/library/view/software-architecture-the/9781492086888/" target="_blank" rel="noopener noreferrer">Software Architecture: The Hard Parts</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://dataintensive.net/" target="_blank" rel="noopener noreferrer">Designing Data-Intensive Applications</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.oreilly.com/library/view/fundamentals-of-software/9781098175504/" target="_blank" rel="noopener noreferrer">Fundamentals of Software Architecture</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://martinfowler.com/books/eaa.html" target="_blank" rel="noopener noreferrer">Patterns of Enterprise Application Architecture</a></li>
+                    </ul>
+                    <p>
+                        I have also read many other books to stay current with frameworks I use, including .NET,
+                        Go, CSS, and Angular.
+                    </p>
+                    <p>
+                        After learning these ideas, I cannot help feeling frustrated when I want to introduce a
+                        pattern or practice that follows sound design principles, but it conflicts with a workplace
+                        convention or a strongly held belief. I may not have the audience, time, or authority to
+                        explain why a different approach would be better.
+                    </p>
+                    <p>
+                        Hobbies give me a place to apply what I have learned and hope that it can eventually become
+                        something meaningful. Even if it does not, the process helps me satisfy my desire to build
+                        high-quality, well-designed systems.
+                    </p>
+                </div>
+            </section>
+
+            <section class="space-y-4">
+                <h2 data-i18n="learningTitle" class="text-2xl font-bold text-slate-800 dark:text-slate-100 hover-shift inline-block border-l-4 border-slate-700 dark:border-slate-400 pl-3">
+                    What I'm learning
+                </h2>
+                <div data-i18n-html="learningText" class="space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+                    <p>
+                        Right now, I am learning about Angular 22, configuration patterns for DevOps deployments,
+                        cloud options, and the trade-offs between technologies for specific use cases and budgets.
+                    </p>
+                    <p>
+                        I am also exploring agentic tools and spec-driven development. These tools are becoming an
+                        important part of the development process, so I want to understand how to integrate them
+                        thoughtfully.
+                    </p>
+                </div>
+            </section>
+
+            <section class="space-y-4">
+                <h2 data-i18n="questioningTitle" class="text-2xl font-bold text-slate-800 dark:text-slate-100 hover-shift inline-block border-l-4 border-slate-700 dark:border-slate-400 pl-3">
+                    What I'm questioning
+                </h2>
+                <div data-i18n-html="questioningText" class="space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+                    <p>
+                        AI agents and tools can improve and accelerate development cycles. However, I am concerned
+                        when people treat the generated software as a black box and abandon the technical judgment
+                        they have developed. A tool may eventually produce useful software without much human
+                        intervention, but I do not believe we are there yet.
+                    </p>
+                    <p>
+                        These tools can be valuable for rapid prototypes, initial design demonstrations, and
+                        exploring decisions and trade-offs. Yet their output is often not well suited to the
+                        actual requirements and may violate important principles of quality software design.
+                    </p>
+                    <p>
+                        I expect these tools to improve, but I still see value in a thoughtful engineer who
+                        understands the problem and can evaluate the result. Blindly adopting a tool without
+                        understanding its output is not a substitute for learning the craft.
+                    </p>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="w-full max-w-4xl mx-auto px-6 py-8 text-center text-xs text-slate-500 dark:text-slate-400 border-t border-slate-200 dark:border-slate-800 mt-12">
+        <p>© Alfredo Luzón (allfre2). Built with clean HTML, Tailwind CSS & JavaScript.</p>
+    </footer>
+
+    <script>
+        function initTheme() {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                document.documentElement.classList.add('dark');
+                updateThemeIcon(true);
+            } else {
+                document.documentElement.classList.remove('dark');
+                updateThemeIcon(false);
+            }
+        }
+
+        function toggleDarkMode() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            updateThemeIcon(isDark);
+        }
+
+        function updateThemeIcon(isDark) {
+            const icon = document.getElementById('theme-icon');
+            icon.className = isDark ? 'fa-solid fa-sun text-sm' : 'fa-solid fa-moon text-sm';
+        }
+
+        const translations = {
+            en: {
+                pageTitle: "My current state of mind | Alfredo Luzón",
+                navStatus: "Available for Software Engineering Projects",
+                backHome: "Back to home",
+                articleTitle: "This is what's on my mind right now",
+                articleIntro: "A living collection of ideas that are keeping my attention and shaping what I want to explore next.",
+                buildingTitle: "What I'm building",
+                buildingText: `<p>After working with service-oriented architectures, SOA, and partially decoupled systems, I started reading books about architecture, DevOps practices, and cloud services. Over the last three or four years, I have read books such as:</p>
+                    <ul class="space-y-2 list-disc pl-6">
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.manning.com/books/microservices-patterns" target="_blank" rel="noopener noreferrer">Microservices Patterns</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.oreilly.com/library/view/software-architecture-the/9781492086888/" target="_blank" rel="noopener noreferrer">Software Architecture: The Hard Parts</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://dataintensive.net/" target="_blank" rel="noopener noreferrer">Designing Data-Intensive Applications</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.oreilly.com/library/view/fundamentals-of-software/9781098175504/" target="_blank" rel="noopener noreferrer">Fundamentals of Software Architecture</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://martinfowler.com/books/eaa.html" target="_blank" rel="noopener noreferrer">Patterns of Enterprise Application Architecture</a></li>
+                    </ul>
+                    <p>I have also read many other books to stay current with frameworks I use, including .NET, Go, CSS, and Angular.</p>
+                    <p>After learning these ideas, I cannot help feeling frustrated when I want to introduce a pattern or practice that follows sound design principles, but it conflicts with a workplace convention or a strongly held belief. I may not have the audience, time, or authority to explain why a different approach would be better.</p>
+                    <p>Hobbies give me a place to apply what I have learned and hope that it can eventually become something meaningful. Even if it does not, the process helps me satisfy my desire to build high-quality, well-designed systems.</p>`,
+                learningTitle: "What I'm learning",
+                learningText: `<p>Right now, I am learning about Angular 22, configuration patterns for DevOps deployments, cloud options, and the trade-offs between technologies for specific use cases and budgets.</p>
+                    <p>I am also exploring agentic tools and spec-driven development. These tools are becoming an important part of the development process, so I want to understand how to integrate them thoughtfully.</p>`,
+                questioningTitle: "What I'm questioning",
+                questioningText: `<p>AI agents and tools can improve and accelerate development cycles. However, I am concerned when people treat the generated software as a black box and abandon the technical judgment they have developed. A tool may eventually produce useful software without much human intervention, but I do not believe we are there yet.</p>
+                    <p>These tools can be valuable for rapid prototypes, initial design demonstrations, and exploring decisions and trade-offs. Yet their output is often not well suited to the actual requirements and may violate important principles of quality software design.</p>
+                    <p>I expect these tools to improve, but I still see value in a thoughtful engineer who understands the problem and can evaluate the result. Blindly adopting a tool without understanding its output is not a substitute for learning the craft.</p>`
+            },
+            es: {
+                pageTitle: "Mi estado mental actual | Alfredo Luzón",
+                navStatus: "Disponible para Proyectos de Ingeniería",
+                backHome: "Volver al inicio",
+                articleTitle: "Esto es lo que tengo en mente ahora mismo",
+                articleIntro: "Una colección viva de ideas que están captando mi atención y dando forma a lo que quiero explorar a continuación.",
+                buildingTitle: "Lo que estoy construyendo",
+                buildingText: `<p>Después de trabajar con arquitecturas orientadas a servicios, SOA y sistemas parcialmente desacoplados, empecé a leer libros sobre arquitectura, prácticas de DevOps y servicios en la nube. Durante los últimos tres o cuatro años he leído obras como:</p>
+                    <ul class="space-y-2 list-disc pl-6">
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.manning.com/books/microservices-patterns" target="_blank" rel="noopener noreferrer">Microservices Patterns</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.oreilly.com/library/view/software-architecture-the/9781492086888/" target="_blank" rel="noopener noreferrer">Software Architecture: The Hard Parts</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://dataintensive.net/" target="_blank" rel="noopener noreferrer">Designing Data-Intensive Applications</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://www.oreilly.com/library/view/fundamentals-of-software/9781098175504/" target="_blank" rel="noopener noreferrer">Fundamentals of Software Architecture</a></li>
+                        <li><a class="font-semibold underline decoration-slate-300 dark:decoration-slate-600 underline-offset-4 hover:text-slate-900 dark:hover:text-white" href="https://martinfowler.com/books/eaa.html" target="_blank" rel="noopener noreferrer">Patterns of Enterprise Application Architecture</a></li>
+                    </ul>
+                    <p>También he leído muchos otros libros para mantenerme al día con los frameworks que uso, entre ellos .NET, Go, CSS y Angular.</p>
+                    <p>Después de aprender estas ideas, no puedo evitar sentir frustración cuando quiero introducir un patrón o una práctica basada en principios sólidos de diseño, pero esta entra en conflicto con una convención del lugar de trabajo o una creencia muy arraigada. Tal vez no tenga la audiencia, el tiempo ni la autoridad necesarios para explicar por qué otro enfoque sería mejor.</p>
+                    <p>Los pasatiempos me ofrecen un espacio para aplicar lo que he aprendido y esperar que, con el tiempo, pueda convertirse en algo significativo. Aunque no sea así, el proceso me ayuda a satisfacer mi deseo de construir sistemas de alta calidad y bien diseñados.</p>`,
+                learningTitle: "Lo que estoy aprendiendo",
+                learningText: `<p>Actualmente estoy aprendiendo Angular 22, patrones de configuración para despliegues de DevOps, opciones de nube y las ventajas y desventajas de distintas tecnologías según el caso de uso y el presupuesto.</p>
+                    <p>También estoy explorando herramientas agénticas y el desarrollo guiado por especificaciones. Estas herramientas están convirtiéndose en una parte importante del proceso de desarrollo, por lo que quiero entender cómo integrarlas de forma cuidadosa.</p>`,
+                questioningTitle: "Lo que estoy cuestionando",
+                questioningText: `<p>Los agentes y las herramientas de inteligencia artificial pueden mejorar y acelerar los ciclos de desarrollo. Sin embargo, me preocupa cuando las personas tratan el software generado como una caja negra y abandonan el criterio técnico que han desarrollado. Tal vez alguna herramienta llegue a producir software útil sin mucha intervención humana, pero no creo que hayamos llegado todavía a ese punto.</p>
+                    <p>Estas herramientas pueden ser útiles para crear prototipos rápidos, demostraciones iniciales de diseño y explorar decisiones y ventajas y desventajas. Aun así, sus resultados muchas veces no se adaptan bien a los requisitos reales y pueden contravenir principios importantes de diseño de software de calidad.</p>
+                    <p>Espero que estas herramientas mejoren, pero sigo viendo el valor de un ingeniero reflexivo que entiende el problema y puede evaluar el resultado. Adoptar una herramienta a ciegas sin entender lo que produce no sustituye el aprendizaje del oficio.</p>`
+            }
+        };
+
+        function switchLang(lang) {
+            const t = translations[lang];
+            localStorage.setItem('language', lang);
+            document.documentElement.lang = lang;
+            document.title = t.pageTitle;
+
+            document.querySelectorAll('[data-i18n], [data-i18n-html]').forEach(el => {
+                const key = el.getAttribute('data-i18n') || el.getAttribute('data-i18n-html');
+                if (t[key]) {
+                    if (el.hasAttribute('data-i18n-html')) {
+                        el.innerHTML = t[key];
+                    } else {
+                        el.innerText = t[key];
+                    }
+                }
+            });
+
+            document.getElementById('btn-en').className = lang === 'en'
+                ? "px-3 py-1 rounded-md transition-all bg-white text-slate-900 shadow-sm dark:bg-slate-700 dark:text-white"
+                : "px-3 py-1 rounded-md transition-all text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white";
+            document.getElementById('btn-es').className = lang === 'es'
+                ? "px-3 py-1 rounded-md transition-all bg-white text-slate-900 shadow-sm dark:bg-slate-700 dark:text-white"
+                : "px-3 py-1 rounded-md transition-all text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white";
+        }
+
+        initTheme();
+        const savedLanguage = localStorage.getItem('language');
+        switchLang(savedLanguage === 'es' ? 'es' : 'en');
+    </script>
+</body>
+</html>

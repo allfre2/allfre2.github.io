@@ -199,6 +199,56 @@
             </div>
         </section>
 
+        <!-- Current State of Mind Section -->
+        <section class="space-y-6 border-t border-slate-200 dark:border-slate-800 pt-12">
+            <h2 data-i18n="mindTitle" class="text-2xl font-bold text-slate-800 dark:text-slate-100 hover-shift inline-block border-l-4 border-slate-700 dark:border-slate-400 pl-3">
+                My current state of mind
+            </h2>
+
+            <a href="./current-state.html" class="block bg-white dark:bg-slate-900 p-8 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-slate-400 dark:hover:border-slate-600 transition-all group">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                    <div>
+                        <h3 data-i18n="mindCardTitle" class="text-xl font-bold text-slate-900 dark:text-white">This is what's on my mind right now</h3>
+                        <p data-i18n="mindCardDesc" class="mt-2 text-slate-600 dark:text-slate-300 leading-relaxed">
+                            A collection of the ideas, questions, and directions shaping my work and curiosity.
+                        </p>
+                    </div>
+                    <span class="inline-flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-200 uppercase tracking-wider whitespace-nowrap group-hover:text-slate-600 dark:group-hover:text-slate-400">
+                        <span data-i18n="mindReadMore">Read the article</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </div>
+            </a>
+        </section>
+
+        <!-- Project Hobbies Section -->
+        <section class="space-y-6 border-t border-slate-200 dark:border-slate-800 pt-12">
+            <h2 data-i18n="hobbiesTitle" class="text-2xl font-bold text-slate-800 dark:text-slate-100 hover-shift inline-block border-l-4 border-amber-500 dark:border-amber-400 pl-3">
+                Hobbies
+            </h2>
+
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-slate-50 dark:bg-slate-900/80 p-6 rounded-xl border border-amber-200 dark:border-amber-900/70 shadow-sm flex flex-col justify-between hover:border-amber-400 dark:hover:border-amber-700 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <span data-i18n="hobbiesLabel" class="text-xs font-bold text-amber-700 dark:text-amber-400 uppercase tracking-wider">Hobby Organization</span>
+                            <i class="fa-brands fa-github text-amber-600 dark:text-amber-400 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-2">TwiddlingBit</h3>
+                        <p data-i18n="hobbiesDesc" class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">
+                            A small idea to keep myself busy. A hobby to finally get some ideas out of my head before (and while) I look for an idea with a different more mature approach. And this maybe has potential to become something real, we'll see ...
+                        </p>
+                    </div>
+                    <div class="mt-6 flex items-center gap-4">
+                        <a href="https://github.com/TwiddlingBit" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-800 dark:text-amber-300 hover:text-amber-600 dark:hover:text-amber-200 uppercase tracking-wider">
+                            <i class="fa-solid fa-arrow-up-right-from-square text-2xs"></i>
+                            <span data-i18n="hobbiesLink">Visit TwiddlingBit</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- External Profiles & Contact Section -->
         <section class="space-y-6 border-t border-slate-200 dark:border-slate-800 pt-12">
             <h2 data-i18n="contactHeading" class="text-2xl font-bold text-slate-800 dark:text-slate-100 hover-shift inline-block border-l-4 border-slate-700 dark:border-slate-400 pl-3">
@@ -219,7 +269,7 @@
                     <!-- Email 2 -->
                     <div class="text-base font-medium text-slate-900 dark:text-slate-100 flex items-center gap-2 justify-center md:justify-start">
                         <i class="fa-solid fa-envelope text-slate-500 dark:text-slate-400"></i>
-                        <a href="mailto:alfredoluzon@gmail.com" class="hover:underline">alfredoluzon@gmail.com</a>
+                        <a href="mailto:alfredoluzon@hotmail.com" class="hover:underline">alfredoluzon@hotmail.com</a>
                     </div>
 
                     <!-- Phone -->
@@ -310,6 +360,14 @@
                 githubDesc: "Most of my public GitHub repositories are games, practice exercises, and side projects I build for fun or to challenge myself to master new technologies and design patterns.",
                 ninoDesc: "Amateur Chess engine written in C implementing the CECP/WinBoard protocol. Features transposition tables, alpha-beta pruning, and tactical evaluation.",
                 twelveToneDesc: "Interactive music theory and harmonic exploration tool designed to visualize relationships between musical notes and scales.",
+                mindTitle: "My current state of mind",
+                mindCardTitle: "This is what's on my mind right now",
+                mindCardDesc: "A collection of the ideas, questions, and directions shaping my work and curiosity.",
+                mindReadMore: "Read the article",
+                hobbiesTitle: "Hobbies",
+                hobbiesLabel: "Hobby Organization",
+                hobbiesDesc: "A small idea to keep myself busy. A hobby to finally get some ideas out of my head before (and while) I look for an idea with a different more mature approach. And this maybe has potential to become something real, we'll see ...",
+                hobbiesLink: "Visit TwiddlingBit",
                 contactHeading: "Contact & Profiles",
                 contactDirect: "Direct Contact",
                 defaultTitle: "Alfredo Luzón",
@@ -329,6 +387,14 @@
                 githubDesc: "La mayoría de mis repositorios públicos en GitHub son juegos, ejercicios prácticos y experimentos que desarrollo por diversión o como reto personal para aprender nuevas tecnologías y arquitecturas.",
                 ninoDesc: "Motor de ajedrez escrito en C que implementa el protocolo CECP/WinBoard. Soporta tablas de transposición, poda alfa-beta y evaluación táctica.",
                 twelveToneDesc: "Herramienta de teoría musical y exploración armónica interactiva creada para visualizar relaciones entre notas y escalas.",
+                mindTitle: "Mi estado mental actual",
+                mindCardTitle: "Esto es lo que tengo en mente ahora mismo",
+                mindCardDesc: "Una colección de ideas, preguntas y direcciones que están dando forma a mi trabajo y curiosidad.",
+                mindReadMore: "Leer el artículo",
+                hobbiesTitle: "Proyectos de Ocio",
+                hobbiesLabel: "Organización de Ocio",
+                hobbiesDesc: "Una pequeña idea para mantenerme ocupado. Un pasatiempo para finalmente sacar algunas ideas de mi cabeza antes (y mientras) busco una idea con un enfoque más maduro y diferente. Y quizá esto tenga potencial para convertirse en algo real, veremos ...",
+                hobbiesLink: "Visitar TwiddlingBit",
                 contactHeading: "Contacto & Perfiles",
                 contactDirect: "Contacto Directo",
                 defaultTitle: "Alfredo Luzón",
@@ -342,6 +408,8 @@
 
         function switchLang(lang) {
             currentLang = lang;
+            localStorage.setItem('language', lang);
+            document.documentElement.lang = lang;
             const t = translations[lang];
 
             // Update text elements via data-i18n
@@ -398,6 +466,9 @@
             const role = translations[currentLang].roleTitle;
             me.innerHTML = `${defaultTitle}<br><span class="text-2xl md:text-3xl font-light text-slate-600 dark:text-slate-400">${role}</span>`;
         }
+
+        const savedLanguage = localStorage.getItem('language');
+        switchLang(savedLanguage === 'es' ? 'es' : 'en');
     </script>
 </body>
 </html>
